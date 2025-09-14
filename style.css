@@ -1,0 +1,43 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+section {
+    border: 1px solid #ccc;
+    margin-bottom: 20px;
+    padding: 10px;
+}
+
+.activo { 
+    color: green; 
+}
+
+h2 {
+    background: #f0f0f0;
+    padding: 5px;
+}
+
+#foto{
+    width: 510px;
+    height: 550px;
+    border-radius: 15px;
+    padding: auto;
+    margin: 20px auto;
+}
+
+.rojo {
+    color: red;
+}
+
+.item {
+    border: 1px solid gray;
+    padding: 5px;
+    margin: 5px;
+}
+
+.importante {
+    text-align: center;
+    font-weight: bold;
+    color: rgb(151, 9, 9);
+}

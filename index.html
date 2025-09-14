@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Parcial - Taller DOM</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>Taller Parcial: Manejo del DOM</h1>
+
+    <!-- ================= Tema 1 ================= -->
+    <section id="tema1">
+        <h2>Tema 1: Selección de elementos</h2>
+        <!-- 1. Seleccionamos el elemento div con un ID y se pondrá
+            el fondo de color AZUL -->
+        <div id="ej1">Ejercicio 1</div>
+        <!-- 2. Seleccionamos los elementos con la clase "ocultar"
+            por lo tanto Ejercicio 2 y el parrafo no se verán en el
+            navegador-->
+        <p class="ocultar"> Ejercicio 2</p>
+        <p class="ocultar"> Seleccionar todos los elementos con una clase
+            especifíca y ocúltalos. 
+        </p>
+        <!-- 3. Usamos querySelector para seleccionar el 
+            párrafo con la clase parrafo y agregamos un borde rojo.
+            Nota: debido a que el primer <p> que se reconoce esta oculto,
+                porque esta en el ejercicio 2, se utilizo la clase, para 
+                poder ver el resultado-->
+        <p> Ejercicio 3</p>
+        <p id="parrafo"> Usar querySelector para seleccionar el primer
+            párrafo y agrega un borde rojo.
+        </p>
+        <!-- 4. Seleccionamos los elementos <li> por TAG.
+            Y contamos cuántos hay. 
+            Nota: cuenta todos los <li> del proyecto-->
+        <ul id="lista1">
+            <li>Rosas</li>
+            <li>Margaritas</li>
+            <li>Peonías</li>
+            <li>Lirios</li>
+        </ul>
+        <!-- 5. Utilizamos querySelectorAll para seleccionar los 
+            botones con la clase btn y los desactivamos-->
+        <button class="btn">Agregar</button>
+        <button class="btn">Eliminar</button>
+    </section>
+
+    <!-- ================= Tema 2 ================= -->
+    <section id="tema2">
+        <h2>Tema 2: Modificación de contenido</h2>
+        <!-- 1. Cambiamos el texto del elemento h3 con el 
+         ID titulo usando innerHTML, viendo en pantalla 'Texto diferente, con textContent'-->
+        <h3 id="titulo">Título original</h3>
+        <!-- 2. Insertamos HTML dinámico en el div con
+         ID contenedor, usando innerHTML, veremos en pantalla un texto-->
+        <div id="contenedor"></div>
+        <!-- 3. Reemplazamos los item de la lista2 con items nuevos, en la pantalla
+         veremos -->
+        <h4> Lista reemplazada</h4>
+        <ul id="lista2">
+            <li>Manzana antigua</li>
+            <li>Pera antigua</li>
+        </ul>
+        <!-- 4. Limpiamos el contenido del contendenor div con ID caja, 
+            y agregamos texto nuevo-->
+        <div id="caja">Texto anterior</div>
+        <!-- 5. Modificamos el valor del input con ID inputNombre y mostramos
+         el contenido en el parrafo con ID resultado-->
+        <input id="inputNombre" type="text" value="Karla">
+        <p id="resultado"></p>
+    </section>
+
+    <!-- ================= Tema 3 ================= -->
+    <section id="tema3">
+        <h2>Tema 3: Atributos y estilos</h2>
+        <!-- 1. Agregamos un atributo 'data-info' a
+            un elemento por clase-->
+        <p class="info">Ejercicio 1 - Agregar atributo 'data-info'</p>
+        <!-- 2. Cambiamos el estilo inline del botón-->
+        <button id="btnEstilo">Botón con estilo</button>
+        <!-- 3. Removemos una clase CSS de varios estilos-->
+        <p class="activo">Texto activo 1</p>
+        <p class="activo">Texto activo 2</p>
+        <!-- 4. Verificamos si un elemento tiene atributo y lo modificamos-->
+        <img id="foto" src="https://i.pinimg.com/1200x/7a/e0/e2/7ae0e233c29b31372ee1a8554394b3c7.jpg" alt="Foto original">
+        <!-- 5. Agregamos una clase dinamica basada en una condición-->
+        <p id="mensaje">Mensaje dinámico</p>
+    </section>
+
+    <!-- ================= Tema 4 ================= -->
+    <section id="tema4">
+        <h2>Tema 4: Creación y adición de elementos</h2>
+        <!-- 1. Creamos un nuevo párrafo y lo agregamos al div por ID-->
+        <div id="contenedor4"></div>
+        <!-- 2. Creamos una lista (script.js) con tres items y la añadimos al body
+            esta lista, se verá luego de la ultima sección.-->
+        <!-- 3. Creamos un botón dinámico (script.js) con evento (evento en el tema 6)-->
+        <!-- 4. Clonamos el elemento div y lo añademos al final-->
+        <div id="original">Elemento original</div>
+        <!-- 5. Creamos un elemento con atributos y estilos iniciales-->
+        <p> Ejercicio 5, botón con atributos y estilos iniciales</p>
+    </section>
+
+    <!-- ================= Tema 5 ================= -->
+    <section id="tema5">
+        <h2>Tema 5: Eliminación y modificación</h2>
+        <!-- 1. Eliminamos el elmento por ID-->
+        <p id="borrar">Este párrafo se debe borrar</p>
+        <!-- 2. Reemplazamos un elemento viejo por uno nuevo, en pantalla veremos -->
+        <div><span id="viejo">Receta de postre</span></div>
+        <!-- 3. Eliminamos todos los hijos de un contenedor, en pantalla ya no veremos
+            la lista -->
+        <ul id="lista5">
+            <li>Fresas</li>
+            <li>Melocotón</li>
+        </ul>
+        <!-- 4. Modificamos un elemento clonado y lo eliminamos-->
+        <div id="clonar">Clonar y eliminar</div>
+        <!-- 5. Eliminamos elemantos basados en una clase condicional, no veremos en 
+            pantalla los elementos con la clase eliminar-->
+        <p class="eliminar">Eliminar elementos</p>
+        <p class="eliminar">basados en clases condicionales </p>
+    </section>
+
+    <!-- ================= Tema 6 ================= -->
+    <section id="tema6">
+        <h2>Tema 6: Eventos e interactividad</h2>
+        <!-- 1. Agregamos un evento click al botón que cambie texto-->
+        <button id="btnEvento">Haz clic</button>
+        <!-- 2. Ejecutar cambios en el input y los veremos en consola-->
+        <input id="inpEvento" type="text" placeholder="Escribe algo">
+        <!-- 3. Agregamos ele vento mouseover para cambiar de color,
+         lo que vereos en pantalla es que al pasar el mouse se vera de color amarillo, al
+         quitar el mouse vovlerá a su color original-->
+        <div id="divHover">Pasa el mouse</div>
+        <!-- 4. Prevenimos submit en un form, para validar-->
+        <form id="formulario">
+            <input id="campo" type="text" required placeholder="Escribe algo">
+            <button type="submit">Enviar</button>
+        </form>
+        <!-- 5. Delegamos eventos en una lista dinámica-->
+        <p> Da clic en 'Agregar item', y verás como se añade un item de ejemplo,
+            si das clic en un item se desaparecerá.
+        </p>
+        <ul id="listaDinamica"></ul>
+        <button id="agregarItem">Agregar item</button>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+<footer>
+    <p>&copy; Taller parcial de María Chávez</p>
+</footer>
+</html>
